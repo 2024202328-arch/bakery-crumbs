@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"
+<head>
+     <meta charset="utf-8">
+     <meta name="viewport"content="width=device, initial-scale=1">
+     <title>Stock Inventory List</title>
+
+</head>
+
+<style>
+     html{
+          scroll-behaviour:smooth;
+     }
+     h1{
+          background-color:#F6DDE2;
+          padding:5px;
+          text-align:center;
+          color:white;
+          font-family:times new roman;
+     }
+     h2{
+          text-align:center;
+          background-color:#FFF3E8;
+          color:#8C6A70;
+     }
+     h3{
+          color:#75190C;
+     }
+     nav{
+          display:flex;
+          flex-wrap:wrap;
+          gap:30px;
+          justify-content:center;
+          padding:10px
+     }          
+     nav a{
+          text-decoration:thickness:3px;
+     }
+     .division1{
+          text-align:center;
+     }
+     header{
+          background-color:#FFF3E8;         
+     }
+     content{
+          text-align:justify;
+          font-size:20px;
+     }
+     th, td{
+          border:1px solid black;
+          padding:20px;
+     }
+     footer{
+          background-color:#F8F5EF;
+          text-align:center;
+     }
+     .checklist{
+          padding-inline-start:3 rem;
+          line-height:2.0;
+          font-weight:bold;
+          color:#8C6A70;
+     }
+     .checklist li::marker{
+          color:#75190C;
+     }
+     .title3{
+          color:#8C6A70;
+     }
+     table{
+          margin:auto;
+          border-collapse:collapse;
+     }
+     
+
+</style>
+
+<body>
+     <h1> Sweet Crumbs Bakery 🍰 </h1>
+     <header>
+          <div class="divison1">
+               <h2>Stock Management System</h2>
+               <nav aria-label="Main navigation">
+                    <a href="">Homepage</a>
+                    <a href="C:\Users\aniss\OneDrive\Desktop\SEM 5\IMD318\SUBLIME HTML EXERCISE\sweet crumbs bakery.html">Product and Description</a>
+                    <a href="C:\Users\aniss\OneDrive\Desktop\SEM 5\IMD318\SUBLIME HTML EXERCISE\stock inventory list.html">Stock Inventory List</a>
+                    <a href="C:\Users\aniss\OneDrive\Desktop\SEM 5\IMD318\SUBLIME HTML EXERCISE\stock available status.html">Stock Available Status</a>
+               </nav>
+          </div>
+     </header>
+
+<h2 class="title2"> Stock Inventory List</h2>
+
+<p> The following table shows the sample inventory records for Sweet Crumbs Bakery</p>
+
+<table border="1">
+     <tr>
+          <th>No</th>
+          <th>Product Name</th>
+          <th>Category</th>
+          <th>Unit Price (RM)</th>
+          <th>Current Stock</th>
+          <th>Availability</th>
+          <th>Option</th>
+          <th>Catalog</th>
+     </tr>
+
+     <tr>
+          <td>1</td>
+          <td>Starwberry Delight Cakes</td>
+          <td>Birthday</td>
+          <td>RM65.00</td>
+          <td>12</td>
+          <td>Available</td>
+          <td><select>
+               <option>Whole Cake</option>
+               <option>Slice</option>
+               <option>Box</option>
+          </select></td>
+          <td><a href="C:\Users\aniss\OneDrive\Desktop\SEM 5\IMD318\Sweet_Crumbs_Bakery_Product_Catalogue.pdf">Download</a></td>
+     </tr>
+
+     <tr>
+          <td>2</td>
+          <td>Classic White Elegance</td>
+          <td>Wedding</td>
+          <td>RM350.00</td>
+          <td>3</td>
+          <td>Limited</td>
+          <td><select>
+               <option>Whole Cake</option>
+               <option>Slice</option>
+               <option>Box</option>
+          </select></td>
+          <td><a href="C:\Users\aniss\OneDrive\Desktop\SEM 5\IMD318\Sweet_Crumbs_Bakery_Product_Catalogue.pdf">Download</a></td>
+     </tr>
+
+     <tr>
+          <td>3</td>
+          <td>Vanilla Cloud Cupcakes</td>
+          <td>Cupcakes</td>
+          <td>RM25.00</td>
+          <td>20</td>
+          <td>Available</td>
+          <td><select>
+               <option>Whole Cake</option>
+               <option>Slice</option>
+               <option>Box</option>
+          </select></td>
+          <td><a href="C:\Users\aniss\OneDrive\Desktop\SEM 5\IMD318\Sweet_Crumbs_Bakery_Product_Catalogue.pdf">Download</a></td>
+     </tr>
+
+     <tr>
+          <td>4</td>
+          <td>Classic New York Cheesecake</td>
+          <td>Cheesecake</td>
+          <td>RM60.00</td>
+          <td>10</td>
+          <td>Available</td>
+          <td><select>
+               <option>Whole Cake</option>
+               <option>Slice</option>
+               <option>Box</option>
+          </select></td>
+          <td><a href="C:\Users\aniss\OneDrive\Desktop\SEM 5\IMD318\Sweet_Crumbs_Bakery_Product_Catalogue.pdf">Download</a></td>
+     </tr>
+
+     <tr>
+          <td>5</td>
+          <td>Chocolate Fudge Cake</td>
+          <td>Chocolate</td>
+          <td>RM55.00</td>
+          <td>14</td>
+          <td>Available</td>
+          <td><select>
+               <option>Whole Cake</option>
+               <option>Slice</option>
+               <option>Box</option>
+          </select></td>
+          <td><a href="C:\Users\aniss\OneDrive\Desktop\SEM 5\IMD318\Sweet_Crumbs_Bakery_Product_Catalogue.pdf">Download</a></td>
+     </tr>
+
+      <tr>
+          <td>6</td>
+          <td>Sweet Treats Box</td>
+          <td>Dessert Box</td>
+          <td>RM35.00</td>
+          <td>20</td>
+          <td>Available</td>
+          <td><select>
+               <option>Whole Cake</option>
+               <option>Slice</option>
+               <option>Box</option>
+          </select></td>
+          <td><a href="C:\Users\aniss\OneDrive\Desktop\SEM 5\IMD318\Sweet_Crumbs_Bakery_Product_Catalogue.pdf">Download</a></td>
+     </tr>
+
+
+</body>
+</html>
